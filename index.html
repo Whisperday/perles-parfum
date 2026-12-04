@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حبيبات معطرة للملابس (100 حبة) | عرض خاص في مراكش</title>
+  <meta
+    name="description"
+    content="باكية حبيبات معطرة للملابس 100 حبة بـ 9 دراهم فقط عوض 18 درهم بعد التخفيض. رائحة منعشة تدوم طويلاً ونعومة للملابس، توصيل داخل مراكش بـ 10 دراهم."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #be185d;
+      --primary-dark: #9d174d;
+      --primary-soft: #fdf2f8;
+      --accent: #e11d48;
+      --accent-soft: #fff1f2;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding-bottom: 88px;
+    }
+
+    .topbar {
+      background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      text-align: center;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+
+    .product-hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    @media (min-width: 820px) {
+      .product-hero {
+        grid-template-columns: 1.06fr 1fr;
+        padding: 30px;
+        gap: 34px;
+      }
+    }
+
+    .gallery-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .main-img-wrap {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      aspect-ratio: 1 / 1;
+      touch-action: pan-y;
+    }
+
+    .main-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge-discount {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.3);
+      z-index: 2;
+    }
+
+    .slide-counter {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .nav-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text);
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      z-index: 2;
+    }
+
+    .nav-arrow.prev {
+      right: 10px;
+    }
+
+    .nav-arrow.next {
+      left: 10px;
+    }
+
+    .img-caption {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .thumb-btn {
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+      padding: 0;
+      cursor: pointer;
+      aspect-ratio: 1 / 1;
+      transition: all 0.2s ease;
+    }
+
+    .thumb-btn.active {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(190, 24, 93, 0.18);
+    }
+
+    .thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .trust-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid #fbcfe8;
+      font-size: 0.84rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .product-info h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    @media (min-width: 820px) {
+      .product-info h1 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 16px;
+    }
+
+    .highlights-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .highlights-list li {
+      font-size: 0.91rem;
+      font-weight: 700;
+      color: var(--text);
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+    }
+
+    .price-box {
+      background: var(--accent-soft);
+      border: 1px solid #fecdd3;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .new-price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .old-price {
+      font-size: 1.15rem;
+      color: #64748b;
+      text-decoration: line-through;
+      font-weight: 700;
+    }
+
+    .saving-tag {
+      background: #ffe4e6;
+      color: #be123c;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .pack-note {
+      width: 100%;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .delivery-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .delivery-pill {
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.04rem;
+      padding: 14px 20px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .secondary-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: #ffffff;
+      color: var(--primary-dark);
+      border: 1.5px solid #fbcfe8;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 16px;
+      border-radius: 12px;
+    }
+
+    .secondary-link-btn:hover {
+      background: var(--primary-soft);
+    }
+
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 20px;
+      margin-top: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    @media (min-width: 768px) {
+      .section-card {
+        padding: 28px;
+      }
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: var(--primary-dark);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .feature-item {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .feature-item h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .feature-item p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .step-box {
+      background: var(--primary-soft);
+      border: 1px solid #fbcfe8;
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .step-box p {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #f8fafc;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 16px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      padding: 0 16px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.96rem;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(190, 24, 93, 0.15);
+    }
+
+    .quick-qty-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .qty-chip {
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--text);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .qty-chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .summary-box {
+      margin-top: 18px;
+      background: #f8fafc;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      margin-top: 8px;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .whatsapp-btn {
+      margin-top: 16px;
+      width: 100%;
+      background: var(--whatsapp);
+      color: #ffffff;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 20px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.06rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
+    }
+
+    .whatsapp-btn:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    .direct-wa-box {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .direct-wa-box a {
+      color: var(--primary-dark);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 50;
+      box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    .sticky-price {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .sticky-price span {
+      color: var(--accent);
+      font-size: 1.12rem;
+    }
+
+    .sticky-sub {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .sticky-btn {
+      background: var(--whatsapp);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.94rem;
+      padding: 10px 18px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    عرض خاص بعد التخفيض: باكية 100 حبة بـ 9 دراهم فقط عوض 18 درهم • التوصيل داخل مراكش بـ 10 دراهم
+  </div>
+
+  <main class="container">
+    <section class="product-hero">
+      <div class="gallery-box">
+        <div class="main-img-wrap" id="swipeBox">
+          <span class="badge-discount">خصم 50%</span>
+          <span class="slide-counter" id="slideCounter">1 / 4</span>
+          <button type="button" class="nav-arrow prev" id="prevSlideBtn" aria-label="الصورة السابقة">›</button>
+          <button type="button" class="nav-arrow next" id="nextSlideBtn" aria-label="الصورة التالية">‹</button>
+          <img
+            id="mainProductImg"
+            src="1000254023.avif"
+            alt="حبيبات معطرة للملابس - باكية 100 حبة"
+          />
+        </div>
+        <div class="img-caption" id="imgCaption">
+          حبيبات معطرة للملابس تمنح رائحة زهرية منعشة دون فرك يدوي مزعج.
+        </div>
+        <div class="thumbs">
+          <button
+            type="button"
+            class="thumb-btn active"
+            data-src="1000254023.avif"
+            data-caption="حبيبات معطرة للملابس تمنح رائحة زهرية منعشة دون فرك يدوي مزعج."
+            aria-label="صورة 1"
+          >
+            <img src="1000254023.avif" alt="حبيبات معطرة للملابس" />
+          </button>
+          <button
+            type="button"
+            class="thumb-btn"
+            data-src="1000254026.avif"
+            data-caption="طريقة الاستعمال والتحكم في درجة العطر حسب كمية الملابس."
+            aria-label="صورة 2"
+          >
+            <img src="1000254026.avif" alt="طريقة استعمال حبيبات الغسيل" />
+          </button>
+          <button
+            type="button"
+            class="thumb-btn"
+            data-src="1000254025.avif"
+            data-caption="سهلة وعملية لإضافة الحبيبات والحفاظ على نظافة الملابس ورائحتها."
+            aria-label="صورة 3"
+          >
+            <img src="1000254025.avif" alt="إضافة الحبيبات للغسيل" />
+          </button>
+          <button
+            type="button"
+            class="thumb-btn"
+            data-src="1000254024.avif"
+            data-caption="تساعد على تنعيم الأقمشة وتقليل الكهرباء الساكنة مع عطر يدوم طويلاً."
+            aria-label="صورة 4"
+          >
+            <img src="1000254024.avif" alt="مميزات حبيبات الغسيل المعطرة" />
+          </button>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <div class="trust-kicker">✓ متوفر للطلب المباشر في مراكش</div>
+        <h1>حبيبات معطرة للملابس (باكية 100 حبة)</h1>
+        <p class="subtitle">
+          حبيبات عطرية عملية للغسيل تضيف للملابس رائحة منعشة ونعومة ملحوظة، مع سهولة تامة في الاستخدام والتحكم في تركيز العطر حسب رغبتك.
+        </p>
+
+        <ul class="highlights-list">
+          <li>باكية 100 حبة بـ 9 دراهم فقط بعد التخفيض عوض 18 درهم</li>
+          <li>رائحة منعشة تدوم طويلاً على الملابس وتساعد على تنعيم الأقمشة</li>
+          <li>توصيل داخل مدينة مراكش بـ 10 دراهم والدفع عند الاستلام</li>
+        </ul>
+
+        <div class="price-box">
+          <span class="new-price">9 دراهم</span>
+          <span class="old-price">18 درهم</span>
+          <span class="saving-tag">وفّر 9 دراهم</span>
+          <div class="pack-note">الثمن خاص بباكية واحدة تحتوي على 100 حبة</div>
+        </div>
+
+        <div class="delivery-strip">
+          <div class="delivery-pill">🚚 توصيل مراكش: 10 دراهم</div>
+          <div class="delivery-pill">💵 الدفع عند الاستلام</div>
+        </div>
+
+        <div class="cta-group">
+          <a href="#order-form" class="cta-btn">اطلب الآن عبر الواتساب</a>
+          <a href="#faq" class="secondary-link-btn">الأسئلة الشائعة وطريقة الطلب</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2 class="section-title">علاش غادي تعجبك هاد الحبيبات؟</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <h3>🌸 عطر يدوم طويلاً</h3>
+          <p>تمنح الملابس رائحة زهرية لطيفة ومنعشة تبقى حاضرة حتى بعد الغسيل والتخزين.</p>
+        </div>
+        <div class="feature-item">
+          <h3>👕 نعومة وحماية للأقمشة</h3>
+          <p>تساعد على تلطيف الملابس وتقليل الكهرباء الساكنة لتبقى مريحة عند الارتداء.</p>
+        </div>
+        <div class="feature-item">
+          <h3>⚡ استعمال سهل وسريع</h3>
+          <p>ما كيطلبش مجهود أو فرك يدوي إضافي؛ تقدر تضبط الكمية حسب قوة العطر اللي بغيتي.</p>
+        </div>
+        <div class="feature-item">
+          <h3>💰 ثمن اقتصادي بعد التخفيض</h3>
+          <p>باكية فيها 100 حبة بـ 9 دراهم فقط عوض 18 درهم، مناسبة للاستعمال اليومي وللأسر.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2 class="section-title">طريقة الاستعمال في 3 خطوات</h2>
+      <div class="steps-grid">
+        <div class="step-box">
+          <span class="step-num">الخطوة 1</span>
+          <p>حدد كمية الحبيبات المناسبة حسب عدد الملابس وقوة العطر المطلوبة.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">الخطوة 2</span>
+          <p>أضف الحبيبات مع الملابس والمنظف المعتاد حسب إرشادات الغسيل.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">الخطوة 3</span>
+          <p>شغّل دورة الغسيل واستمتع بملابس ذات رائحة منعشة ونعومة مميزة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card" id="order-form">
+      <h2 class="section-title">عمر معلوماتك للطلب (الدفع عند الاستلام)</h2>
+      <form id="whatsappOrderForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="customerName">الاسم الكامل *</label>
+            <input type="text" id="customerName" name="customerName" placeholder="مثال: ياسين العلوي" required />
+          </div>
+
+          <div class="field">
+            <label for="customerPhone">رقم الهاتف *</label>
+            <input type="tel" id="customerPhone" name="customerPhone" placeholder="مثال: 06XXXXXXXX" required />
+          </div>
+
+          <div class="field">
+            <label for="neighborhood">الحي / المنطقة في مراكش *</label>
+            <input type="text" id="neighborhood" name="neighborhood" placeholder="مثال: جليز، المنارة، المسيرة..." required />
+          </div>
+
+          <div class="field">
+            <label for="quantity">عدد الباكيات (الباكية = 100 حبة)</label>
+            <select id="quantity" name="quantity">
+              <option value="1" selected>1 باكية (100 حبة) - 9 دراهم</option>
+              <option value="2">2 باكيات (200 حبة) - 18 درهم</option>
+              <option value="3">3 باكيات (300 حبة) - 27 درهم</option>
+              <option value="4">4 باكيات (400 حبة) - 36 درهم</option>
+              <option value="5">5 باكيات (500 حبة) - 45 درهم</option>
+            </select>
+            <div class="quick-qty-row" role="group" aria-label="اختيار سريع للكمية">
+              <button type="button" class="qty-chip active" data-qty="1">1 باكية</button>
+              <button type="button" class="qty-chip" data-qty="2">2 باكيات</button>
+              <button type="button" class="qty-chip" data-qty="3">3 باكيات</button>
+              <button type="button" class="qty-chip" data-qty="5">5 باكيات</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary-box">
+          <div class="summary-row">
+            <span>الكمية المختارة:</span>
+            <span id="qtySummaryText">1 باكية (100 حبة)</span>
+          </div>
+          <div class="summary-row">
+            <span>ثمن الباكيات:</span>
+            <span id="itemsTotalText">9 دراهم</span>
+          </div>
+          <div class="summary-row">
+            <span>التوصيل داخل مراكش:</span>
+            <span id="deliveryText">10 دراهم</span>
+          </div>
+          <div class="summary-total">
+            <span>المجموع الإجمالي:</span>
+            <span id="grandTotalText">19 درهم</span>
+          </div>
+        </div>
+
+        <button type="submit" class="whatsapp-btn">
+          تأكيد الطلب عبر الواتساب (0664280883)
+        </button>
+
+        <div class="direct-wa-box">
+          تحتاج مساعدة سريعة؟
+          <a
+            href="https://wa.me/212664280883?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%AD%D9%88%D9%84%20%D8%AD%D8%A8%D9%8A%D8%A8%D8%A7%D8%AA%20%D9%85%D8%B9%D8%B7%D8%B1%D8%A9%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%20(100%20%D8%AD%D8%A8%D8%A9)."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            راسلنا مباشرة على واتساب: 0664280883
+          </a>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-card" id="faq">
+      <h2 class="section-title">الأسئلة الشائعة</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>شحال كاين من حبة في الباكية وبشحال الثمن؟</summary>
+          <p class="faq-answer">
+            الباكية فيها 100 حبة، والثمن ديالها 9 دراهم فقط بعد التخفيض عوض 18 درهم.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>شحال ثمن التوصيل وكيفاش كيكون الدفع؟</summary>
+          <p class="faq-answer">
+            التوصيل داخل مراكش بـ 10 دراهم، والدفع كيكون عند الاستلام ملي كتوصل الطلبية.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>كيفاش كتوصل الطلبية عبر الواتساب؟</summary>
+          <p class="faq-answer">
+            ملي كتعمر الفورم وكتضغط على تأكيد الطلب، كيتفتح الواتساب على الرقم 0664280883 برسالة مرتبة فيها جميع معلومات الطلب والمجموع.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <p class="footer-note">
+      للتواصل المباشر والاستفسار: 0664280883 • التوصيل داخل مراكش بـ 10 دراهم • الدفع عند الاستلام
+    </p>
+  </main>
+
+  <div class="sticky-bar">
+    <div class="sticky-price">
+      100 حبة بـ <span>9 دراهم</span>
+      <span class="sticky-sub">عوض 18 درهم • توصيل مراكش 10 دراهم</span>
+    </div>
+    <a href="#order-form" class="sticky-btn">اطلب الآن</a>
+  </div>
+
+  <script>
+    (function () {
+      const UNIT_PRICE = 9;
+      const DELIVERY_FEE = 10;
+      const WHATSAPP_NUMBER = "212664280883";
+
+      const images = [
+        {
+          src: "1000254023.avif",
+          caption: "حبيبات معطرة للملابس تمنح رائحة زهرية منعشة دون فرك يدوي مزعج."
+        },
+        {
+          src: "1000254026.avif",
+          caption: "طريقة الاستعمال والتحكم في درجة العطر حسب كمية الملابس."
+        },
+        {
+          src: "1000254025.avif",
+          caption: "سهلة وعملية لإضافة الحبيبات والحفاظ على نظافة الملابس ورائحتها."
+        },
+        {
+          src: "1000254024.avif",
+          caption: "تساعد على تنعيم الأقمشة وتقليل الكهرباء الساكنة مع عطر يدوم طويلاً."
+        }
+      ];
+
+      let currentIdx = 0;
+      const mainImg = document.getElementById("mainProductImg");
+      const imgCaption = document.getElementById("imgCaption");
+      const slideCounter = document.getElementById("slideCounter");
+      const thumbBtns = Array.from(document.querySelectorAll(".thumb-btn"));
+      const swipeBox = document.getElementById("swipeBox");
+      const prevBtn = document.getElementById("prevSlideBtn");
+      const nextBtn = document.getElementById("nextSlideBtn");
+
+      function setSlide(index) {
+        currentIdx = (index + images.length) % images.length;
+        mainImg.src = images[currentIdx].src;
+        imgCaption.textContent = images[currentIdx].caption;
+        slideCounter.textContent = (currentIdx + 1) + " / " + images.length;
+        thumbBtns.forEach((btn, i) => {
+          btn.classList.toggle("active", i === currentIdx);
+        });
+      }
+
+      thumbBtns.forEach((btn, idx) => {
+        btn.addEventListener("click", () => setSlide(idx));
+      });
+
+      prevBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setSlide(currentIdx - 1);
+      });
+
+      nextBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setSlide(currentIdx + 1);
+      });
+
+      let touchStartX = 0;
+      swipeBox.addEventListener("touchstart", (e) => {
+        if (e.changedTouches && e.changedTouches.length > 0) {
+          touchStartX = e.changedTouches[0].clientX;
+        }
+      }, { passive: true });
+
+      swipeBox.addEventListener("touchend", (e) => {
+        if (e.changedTouches && e.changedTouches.length > 0) {
+          const touchEndX = e.changedTouches[0].clientX;
+          const diff = touchEndX - touchStartX;
+          if (Math.abs(diff) > 40) {
+            if (diff < 0) {
+              setSlide(currentIdx + 1);
+            } else {
+              setSlide(currentIdx - 1);
+            }
+          }
+        }
+      }, { passive: true });
+
+      const quantitySelect = document.getElementById("quantity");
+      const qtyChips = Array.from(document.querySelectorAll(".qty-chip"));
+      const qtySummaryText = document.getElementById("qtySummaryText");
+      const itemsTotalText = document.getElementById("itemsTotalText");
+      const grandTotalText = document.getElementById("grandTotalText");
+
+      function syncChips(qty) {
+        qtyChips.forEach((chip) => {
+          chip.classList.toggle("active", parseInt(chip.dataset.qty, 10) === qty);
+        });
+      }
+
+      function updateSummary() {
+        const qty = parseInt(quantitySelect.value, 10) || 1;
+        const itemsTotal = qty * UNIT_PRICE;
+        const grandTotal = itemsTotal + DELIVERY_FEE;
+        const packLabel = qty === 1 ? "1 باكية" : qty + " باكيات";
+        qtySummaryText.textContent = packLabel + " (" + (qty * 100) + " حبة)";
+        itemsTotalText.textContent = itemsTotal + " درهم";
+        grandTotalText.textContent = grandTotal + " درهم";
+        syncChips(qty);
+        return { qty, itemsTotal, grandTotal };
+      }
+
+      qtyChips.forEach((chip) => {
+        chip.addEventListener("click", () => {
+          quantitySelect.value = chip.dataset.qty;
+          updateSummary();
+        });
+      });
+
+      quantitySelect.addEventListener("change", updateSummary);
+      updateSummary();
+
+      const form = document.getElementById("whatsappOrderForm");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById("customerName").value.trim();
+        const phone = document.getElementById("customerPhone").value.trim();
+        const neighborhood = document.getElementById("neighborhood").value.trim();
+        const { qty, itemsTotal, grandTotal } = updateSummary();
+
+        if (!name || !phone || !neighborhood) {
+          alert("المرجو تعبئة الاسم الكامل، رقم الهاتف، والحي في مراكش.");
+          return;
+        }
+
+        const message =
+          "طلب جديد - حبيبات معطرة للملابس (100 حبة)\n" +
+          "------------------------\n" +
+          "الاسم: " + name + "\n" +
+          "الهاتف: " + phone + "\n" +
+          "المدينة / الحي: مراكش - " + neighborhood + "\n" +
+          "الكمية: " + qty + " باكية (" + (qty * 100) + " حبة)\n" +
+          "ثمن الباكيات (9 د/باكية): " + itemsTotal + " درهم\n" +
+          "التوصيل داخل مراكش: " + DELIVERY_FEE + " درهم\n" +
+          "المجموع الكلي: " + grandTotal + " درهم\n" +
+          "الدفع: عند الاستلام";
+
+        const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+    })();
+  </script>
+</body>
+</html>
