@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>حبيبات معطرة للملابس (100 حبة) | عرض خاص في مراكش</title>
+  <title>حبيبات معطرة للملابس (100 حبة) | انتعاش ونعومة تدوم طويلاً</title>
   <meta
     name="description"
-    content="باكية حبيبات معطرة للملابس 100 حبة بـ 9 دراهم فقط عوض 18 درهم بعد التخفيض. رائحة منعشة تدوم طويلاً ونعومة للملابس، توصيل داخل مراكش بـ 10 دراهم."
+    content="حبيبات معطرة مركزة للملابس — باكية 100 حبة بسعر 9 دراهم فقط بعد التخفيض بدلاً من 18 درهماً. توصيل داخل مراكش بـ 10 دراهم والدفع عند الاستلام."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --primary: #be185d;
-      --primary-dark: #9d174d;
+      --primary: #9d174d;
+      --primary-dark: #831843;
       --primary-soft: #fdf2f8;
-      --accent: #e11d48;
+      --accent: #be123c;
       --accent-soft: #fff1f2;
       --bg: #f8fafc;
       --card: #ffffff;
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
-      --whatsapp: #16a34a;
-      --whatsapp-dark: #15803d;
-      --shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --whatsapp: #15803d;
+      --whatsapp-hover: #166534;
+      --shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
       --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
     }
 
@@ -43,41 +43,41 @@
       font-family: 'Cairo', sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.7;
-      padding-bottom: 88px;
+      line-height: 1.75;
+      padding-bottom: 90px;
     }
 
     .topbar {
       background: linear-gradient(90deg, var(--primary-dark), var(--primary));
       color: #ffffff;
       text-align: center;
-      padding: 10px 14px;
+      padding: 10px 16px;
       font-size: 0.88rem;
       font-weight: 700;
     }
 
     .container {
-      max-width: 1000px;
+      max-width: 1020px;
       margin: 0 auto;
-      padding: 20px 16px;
+      padding: 22px 16px;
     }
 
     .product-hero {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 24px;
+      gap: 26px;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 22px;
+      border-radius: 24px;
       padding: 20px;
       box-shadow: var(--shadow);
     }
 
-    @media (min-width: 820px) {
+    @media (min-width: 840px) {
       .product-hero {
-        grid-template-columns: 1.06fr 1fr;
-        padding: 30px;
-        gap: 34px;
+        grid-template-columns: 1.05fr 1fr;
+        padding: 32px;
+        gap: 36px;
       }
     }
 
@@ -111,10 +111,10 @@
       background: var(--accent);
       color: #ffffff;
       font-weight: 800;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       padding: 5px 12px;
       border-radius: 999px;
-      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.3);
+      box-shadow: 0 4px 12px rgba(190, 18, 60, 0.28);
       z-index: 2;
     }
 
@@ -122,7 +122,7 @@
       position: absolute;
       bottom: 12px;
       left: 12px;
-      background: rgba(15, 23, 42, 0.72);
+      background: rgba(15, 23, 42, 0.74);
       color: #ffffff;
       font-weight: 700;
       font-size: 0.78rem;
@@ -142,7 +142,7 @@
       background: rgba(255, 255, 255, 0.92);
       color: var(--text);
       font-family: 'Cairo', sans-serif;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       font-weight: 800;
       cursor: pointer;
       display: inline-flex;
@@ -165,7 +165,7 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 10px 14px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--muted);
       font-weight: 600;
     }
@@ -189,7 +189,7 @@
 
     .thumb-btn.active {
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(190, 24, 93, 0.18);
+      box-shadow: 0 0 0 3px rgba(157, 23, 77, 0.16);
     }
 
     .thumb-btn img {
@@ -199,14 +199,12 @@
       display: block;
     }
 
-    .trust-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .kicker {
+      display: inline-block;
       background: var(--primary-soft);
       color: var(--primary-dark);
       border: 1px solid #fbcfe8;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 800;
       padding: 4px 12px;
       border-radius: 999px;
@@ -220,9 +218,9 @@
       margin-bottom: 10px;
     }
 
-    @media (min-width: 820px) {
+    @media (min-width: 840px) {
       .product-info h1 {
-        font-size: 1.8rem;
+        font-size: 1.82rem;
       }
     }
 
@@ -241,13 +239,13 @@
     }
 
     .highlights-list li {
-      font-size: 0.91rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--text);
       background: #f8fafc;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 9px 12px;
+      padding: 9px 13px;
     }
 
     .price-box {
@@ -269,7 +267,7 @@
     }
 
     .old-price {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       color: #64748b;
       text-decoration: line-through;
       font-weight: 700;
@@ -277,7 +275,7 @@
 
     .saving-tag {
       background: #ffe4e6;
-      color: #be123c;
+      color: var(--accent);
       font-size: 0.8rem;
       font-weight: 800;
       padding: 3px 10px;
@@ -286,7 +284,7 @@
 
     .pack-note {
       width: 100%;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 700;
       color: var(--primary-dark);
     }
@@ -318,17 +316,14 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
       width: 100%;
       background: var(--primary);
       color: #ffffff;
       text-decoration: none;
       font-weight: 800;
-      font-size: 1.04rem;
+      font-size: 1.02rem;
       padding: 14px 20px;
       border-radius: 14px;
-      border: none;
-      cursor: pointer;
       transition: background 0.2s ease;
     }
 
@@ -371,7 +366,7 @@
     }
 
     .section-title {
-      font-size: 1.3rem;
+      font-size: 1.28rem;
       font-weight: 800;
       margin-bottom: 16px;
       color: var(--primary-dark);
@@ -432,7 +427,7 @@
       background: var(--primary);
       color: #ffffff;
       font-weight: 800;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       padding: 2px 10px;
       border-radius: 999px;
       margin-bottom: 8px;
@@ -462,7 +457,7 @@
       cursor: pointer;
       padding: 14px 16px;
       font-weight: 800;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--text);
       display: flex;
       align-items: center;
@@ -511,7 +506,7 @@
     }
 
     .field label {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--text);
     }
@@ -532,7 +527,7 @@
     .field select:focus {
       outline: none;
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(190, 24, 93, 0.15);
+      box-shadow: 0 0 0 3px rgba(157, 23, 77, 0.14);
     }
 
     .quick-qty-row {
@@ -572,7 +567,7 @@
       display: flex;
       justify-content: space-between;
       margin-bottom: 8px;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       font-weight: 600;
     }
 
@@ -582,7 +577,7 @@
       border-top: 1px solid var(--border);
       padding-top: 10px;
       margin-top: 8px;
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--primary-dark);
     }
@@ -596,14 +591,14 @@
       border-radius: 14px;
       padding: 15px 20px;
       font-family: 'Cairo', sans-serif;
-      font-size: 1.06rem;
+      font-size: 1.04rem;
       font-weight: 800;
       cursor: pointer;
-      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
+      box-shadow: 0 8px 20px rgba(21, 128, 61, 0.24);
     }
 
     .whatsapp-btn:hover {
-      background: var(--whatsapp-dark);
+      background: var(--whatsapp-hover);
     }
 
     .direct-wa-box {
@@ -668,14 +663,14 @@
     .footer-note {
       text-align: center;
       color: var(--muted);
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       margin-top: 24px;
     }
   </style>
 </head>
 <body>
   <div class="topbar">
-    عرض خاص بعد التخفيض: باكية 100 حبة بـ 9 دراهم فقط عوض 18 درهم • التوصيل داخل مراكش بـ 10 دراهم
+    عرض خاص: باكية 100 حبة بـ 9 دراهم فقط بدلاً من 18 درهماً • التوصيل داخل مراكش بـ 10 دراهم والدفع عند الاستلام
   </div>
 
   <main class="container">
@@ -688,76 +683,76 @@
           <button type="button" class="nav-arrow next" id="nextSlideBtn" aria-label="الصورة التالية">‹</button>
           <img
             id="mainProductImg"
-            src="1000254023.avif"
+            src="pic1.jpeg"
             alt="حبيبات معطرة للملابس - باكية 100 حبة"
           />
         </div>
         <div class="img-caption" id="imgCaption">
-          حبيبات معطرة للملابس تمنح رائحة زهرية منعشة دون فرك يدوي مزعج.
+          حبيبات معطرة مركزة للملابس تمنح رائحة زهرية منعشة بسهولة وراحة أثناء الغسيل.
         </div>
         <div class="thumbs">
           <button
             type="button"
             class="thumb-btn active"
-            data-src="1000254023.avif"
-            data-caption="حبيبات معطرة للملابس تمنح رائحة زهرية منعشة دون فرك يدوي مزعج."
+            data-src="pic1.jpeg"
+            data-caption="حبيبات معطرة مركزة للملابس تمنح رائحة زهرية منعشة بسهولة وراحة أثناء الغسيل."
             aria-label="صورة 1"
           >
-            <img src="1000254023.avif" alt="حبيبات معطرة للملابس" />
+            <img src="pic1.jpeg" alt="حبيبات معطرة للملابس" />
           </button>
           <button
             type="button"
             class="thumb-btn"
-            data-src="1000254026.avif"
-            data-caption="طريقة الاستعمال والتحكم في درجة العطر حسب كمية الملابس."
+            data-src="pic2.jpeg"
+            data-caption="إرشادات الاستخدام والتحكم في درجة العطر حسب كمية الملابس."
             aria-label="صورة 2"
           >
-            <img src="1000254026.avif" alt="طريقة استعمال حبيبات الغسيل" />
+            <img src="pic2.jpeg" alt="طريقة استعمال حبيبات الغسيل" />
           </button>
           <button
             type="button"
             class="thumb-btn"
-            data-src="1000254025.avif"
-            data-caption="سهلة وعملية لإضافة الحبيبات والحفاظ على نظافة الملابس ورائحتها."
+            data-src="pic3.jpeg"
+            data-caption="استخدام عملي وسريع للحفاظ على نظافة الملابس وانتعاشها."
             aria-label="صورة 3"
           >
-            <img src="1000254025.avif" alt="إضافة الحبيبات للغسيل" />
+            <img src="pic3.jpeg" alt="إضافة الحبيبات للغسيل" />
           </button>
           <button
             type="button"
             class="thumb-btn"
-            data-src="1000254024.avif"
-            data-caption="تساعد على تنعيم الأقمشة وتقليل الكهرباء الساكنة مع عطر يدوم طويلاً."
+            data-src="pic4.jpeg"
+            data-caption="تساعد على تنعيم الأقمشة وتقليل الكهرباء الساكنة مع ثبات عطري طويل."
             aria-label="صورة 4"
           >
-            <img src="1000254024.avif" alt="مميزات حبيبات الغسيل المعطرة" />
+            <img src="pic4.jpeg" alt="مميزات حبيبات الغسيل المعطرة" />
           </button>
         </div>
       </div>
 
       <div class="product-info">
-        <div class="trust-kicker">✓ متوفر للطلب المباشر في مراكش</div>
+        <div class="kicker">متوفر للطلب الفوري في مراكش</div>
         <h1>حبيبات معطرة للملابس (باكية 100 حبة)</h1>
         <p class="subtitle">
-          حبيبات عطرية عملية للغسيل تضيف للملابس رائحة منعشة ونعومة ملحوظة، مع سهولة تامة في الاستخدام والتحكم في تركيز العطر حسب رغبتك.
+          حبيبات عطرية عالية التركيز مخصصة للغسيل، تضفي على الملابس والمفروشات شذاً منعشاً ولمسة ناعمة، مع إمكانية التحكم في كثافة العطر بسهولة تامة.
         </p>
 
         <ul class="highlights-list">
-          <li>باكية 100 حبة بـ 9 دراهم فقط بعد التخفيض عوض 18 درهم</li>
-          <li>رائحة منعشة تدوم طويلاً على الملابس وتساعد على تنعيم الأقمشة</li>
-          <li>توصيل داخل مدينة مراكش بـ 10 دراهم والدفع عند الاستلام</li>
+          <li>باكية تحتوي على 100 حبة بسعر 9 دراهم فقط بدلاً من 18 درهماً</li>
+          <li>رائحة زهرية منعشة تدوم طويلاً مع عناية ناعمة بألياف الملابس</li>
+          <li>توصيل سريع داخل مدينة مراكش بـ 10 دراهم مع الدفع عند الاستلام</li>
         </ul>
 
         <div class="price-box">
           <span class="new-price">9 دراهم</span>
-          <span class="old-price">18 درهم</span>
-          <span class="saving-tag">وفّر 9 دراهم</span>
-          <div class="pack-note">الثمن خاص بباكية واحدة تحتوي على 100 حبة</div>
+          <span class="old-price">18 درهماً</span>
+          <span class="saving-tag">توفير 9 دراهم</span>
+          <div class="pack-note">السعر مخصص لباكية واحدة تحتوي على 100 حبة</div>
         </div>
 
         <div class="delivery-strip">
-          <div class="delivery-pill">🚚 توصيل مراكش: 10 دراهم</div>
-          <div class="delivery-pill">💵 الدفع عند الاستلام</div>
+          <div class="delivery-pill">توصيل مراكش: 10 دراهم</div>
+          <div class="delivery-pill">الدفع عند الاستلام</div>
         </div>
 
         <div class="cta-group">
@@ -768,52 +763,52 @@
     </section>
 
     <section class="section-card">
-      <h2 class="section-title">علاش غادي تعجبك هاد الحبيبات؟</h2>
+      <h2 class="section-title">مزايا المنتج</h2>
       <div class="features-grid">
         <div class="feature-item">
-          <h3>🌸 عطر يدوم طويلاً</h3>
-          <p>تمنح الملابس رائحة زهرية لطيفة ومنعشة تبقى حاضرة حتى بعد الغسيل والتخزين.</p>
+          <h3>ثبات عطري يدوم طويلاً</h3>
+          <p>تمنح الملابس رائحة منعشة ومريحة تبقى ملموسة بعد الغسيل وأثناء حفظ الملابس في الخزانة.</p>
         </div>
         <div class="feature-item">
-          <h3>👕 نعومة وحماية للأقمشة</h3>
-          <p>تساعد على تلطيف الملابس وتقليل الكهرباء الساكنة لتبقى مريحة عند الارتداء.</p>
+          <h3>نعومة وحماية للأقمشة</h3>
+          <p>تساعد على تلطيف ملمس الأقمشة وتقليل الكهرباء الساكنة لتوفير راحة أفضل عند الارتداء.</p>
         </div>
         <div class="feature-item">
-          <h3>⚡ استعمال سهل وسريع</h3>
-          <p>ما كيطلبش مجهود أو فرك يدوي إضافي؛ تقدر تضبط الكمية حسب قوة العطر اللي بغيتي.</p>
+          <h3>سهولة ودقة في الاستخدام</h3>
+          <p>تتيح لك تحديد الكمية المناسبة حسب حجم الغسلة ودرجة العطر المفضلة دون أي تعقيد.</p>
         </div>
         <div class="feature-item">
-          <h3>💰 ثمن اقتصادي بعد التخفيض</h3>
-          <p>باكية فيها 100 حبة بـ 9 دراهم فقط عوض 18 درهم، مناسبة للاستعمال اليومي وللأسر.</p>
+          <h3>قيمة اقتصادية مميزة</h3>
+          <p>باكية من 100 حبة بسعر 9 دراهم فقط بعد التخفيض بدلاً من 18 درهماً، مناسبة للاستخدام اليومي.</p>
         </div>
       </div>
     </section>
 
     <section class="section-card">
-      <h2 class="section-title">طريقة الاستعمال في 3 خطوات</h2>
+      <h2 class="section-title">طريقة الاستعمال في ثلاث خطوات</h2>
       <div class="steps-grid">
         <div class="step-box">
           <span class="step-num">الخطوة 1</span>
-          <p>حدد كمية الحبيبات المناسبة حسب عدد الملابس وقوة العطر المطلوبة.</p>
+          <p>اختر كمية الحبيبات المناسبة وفق عدد قطع الملابس وتركيز العطر المطلوب.</p>
         </div>
         <div class="step-box">
           <span class="step-num">الخطوة 2</span>
-          <p>أضف الحبيبات مع الملابس والمنظف المعتاد حسب إرشادات الغسيل.</p>
+          <p>أضف الحبيبات مع الغسيل والمنظف المعتاد وفق إرشادات الاستخدام.</p>
         </div>
         <div class="step-box">
           <span class="step-num">الخطوة 3</span>
-          <p>شغّل دورة الغسيل واستمتع بملابس ذات رائحة منعشة ونعومة مميزة.</p>
+          <p>شغّل دورة الغسيل المعتادة لتحصل على ملابس منعشة وناعمة الملمس.</p>
         </div>
       </div>
     </section>
 
     <section class="section-card" id="order-form">
-      <h2 class="section-title">عمر معلوماتك للطلب (الدفع عند الاستلام)</h2>
+      <h2 class="section-title">نموذج الطلب (الدفع عند الاستلام)</h2>
       <form id="whatsappOrderForm">
         <div class="form-grid">
           <div class="field">
             <label for="customerName">الاسم الكامل *</label>
-            <input type="text" id="customerName" name="customerName" placeholder="مثال: ياسين العلوي" required />
+            <input type="text" id="customerName" name="customerName" placeholder="أدخل اسمك الكامل" required />
           </div>
 
           <div class="field">
@@ -822,7 +817,7 @@
           </div>
 
           <div class="field">
-            <label for="neighborhood">الحي / المنطقة في مراكش *</label>
+            <label for="neighborhood">الحي أو المنطقة في مراكش *</label>
             <input type="text" id="neighborhood" name="neighborhood" placeholder="مثال: جليز، المنارة، المسيرة..." required />
           </div>
 
@@ -830,10 +825,10 @@
             <label for="quantity">عدد الباكيات (الباكية = 100 حبة)</label>
             <select id="quantity" name="quantity">
               <option value="1" selected>1 باكية (100 حبة) - 9 دراهم</option>
-              <option value="2">2 باكيات (200 حبة) - 18 درهم</option>
-              <option value="3">3 باكيات (300 حبة) - 27 درهم</option>
-              <option value="4">4 باكيات (400 حبة) - 36 درهم</option>
-              <option value="5">5 باكيات (500 حبة) - 45 درهم</option>
+              <option value="2">2 باكيات (200 حبة) - 18 درهماً</option>
+              <option value="3">3 باكيات (300 حبة) - 27 درهماً</option>
+              <option value="4">4 باكيات (400 حبة) - 36 درهماً</option>
+              <option value="5">5 باكيات (500 حبة) - 45 درهماً</option>
             </select>
             <div class="quick-qty-row" role="group" aria-label="اختيار سريع للكمية">
               <button type="button" class="qty-chip active" data-qty="1">1 باكية</button>
@@ -850,31 +845,31 @@
             <span id="qtySummaryText">1 باكية (100 حبة)</span>
           </div>
           <div class="summary-row">
-            <span>ثمن الباكيات:</span>
+            <span>قيمة الباكيات:</span>
             <span id="itemsTotalText">9 دراهم</span>
           </div>
           <div class="summary-row">
-            <span>التوصيل داخل مراكش:</span>
+            <span>رسوم التوصيل داخل مراكش:</span>
             <span id="deliveryText">10 دراهم</span>
           </div>
           <div class="summary-total">
-            <span>المجموع الإجمالي:</span>
-            <span id="grandTotalText">19 درهم</span>
+            <span>الإجمالي المستحق:</span>
+            <span id="grandTotalText">19 درهماً</span>
           </div>
         </div>
 
         <button type="submit" class="whatsapp-btn">
-          تأكيد الطلب عبر الواتساب (0664280883)
+          إرسال الطلب عبر الواتساب (0664280883)
         </button>
 
         <div class="direct-wa-box">
-          تحتاج مساعدة سريعة؟
+          للاستفسار المباشر:
           <a
-            href="https://wa.me/212664280883?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%AD%D9%88%D9%84%20%D8%AD%D8%A8%D9%8A%D8%A8%D8%A7%D8%AA%20%D9%85%D8%B9%D8%B7%D8%B1%D8%A9%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%20(100%20%D8%AD%D8%A8%D8%A9)."
+            href="https://wa.me/212664280883?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%A8%D9%8A%D8%A8%D8%A7%D8%AA%20%D9%85%D8%B9%D8%B7%D8%B1%D8%A9%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%20(100%20%D8%AD%D8%A8%D8%A9)."
             target="_blank"
             rel="noopener noreferrer"
           >
-            راسلنا مباشرة على واتساب: 0664280883
+            تواصل معنا عبر الواتساب: 0664280883
           </a>
         </div>
       </form>
@@ -884,35 +879,35 @@
       <h2 class="section-title">الأسئلة الشائعة</h2>
       <div class="faq-list">
         <details class="faq-item">
-          <summary>شحال كاين من حبة في الباكية وبشحال الثمن؟</summary>
+          <summary>ما عدد الحبات في الباكية وما هو السعر الحالي؟</summary>
           <p class="faq-answer">
-            الباكية فيها 100 حبة، والثمن ديالها 9 دراهم فقط بعد التخفيض عوض 18 درهم.
+            تحتوي كل باكية على 100 حبة، وسعرها 9 دراهم فقط بعد التخفيض بدلاً من 18 درهماً.
           </p>
         </details>
         <details class="faq-item">
-          <summary>شحال ثمن التوصيل وكيفاش كيكون الدفع؟</summary>
+          <summary>ما تكلفة التوصيل وكيف تتم عملية الدفع؟</summary>
           <p class="faq-answer">
-            التوصيل داخل مراكش بـ 10 دراهم، والدفع كيكون عند الاستلام ملي كتوصل الطلبية.
+            يبلغ سعر التوصيل داخل مدينة مراكش 10 دراهم، ويتم الدفع نقداً عند استلام الطلب.
           </p>
         </details>
         <details class="faq-item">
-          <summary>كيفاش كتوصل الطلبية عبر الواتساب؟</summary>
+          <summary>كيف يتم تأكيد الطلب بعد تعبئة النموذج؟</summary>
           <p class="faq-answer">
-            ملي كتعمر الفورم وكتضغط على تأكيد الطلب، كيتفتح الواتساب على الرقم 0664280883 برسالة مرتبة فيها جميع معلومات الطلب والمجموع.
+            عند الضغط على زر إرسال الطلب عبر الواتساب، يتم فتح محادثة مباشرة على الرقم 0664280883 تتضمن تفاصيل الطلب والمجموع النهائي لتأكيده بسهولة.
           </p>
         </details>
       </div>
     </section>
 
     <p class="footer-note">
-      للتواصل المباشر والاستفسار: 0664280883 • التوصيل داخل مراكش بـ 10 دراهم • الدفع عند الاستلام
+      خدمة العملاء والطلبات: 0664280883 • التوصيل داخل مراكش بـ 10 دراهم • الدفع عند الاستلام
     </p>
   </main>
 
   <div class="sticky-bar">
     <div class="sticky-price">
       100 حبة بـ <span>9 دراهم</span>
-      <span class="sticky-sub">عوض 18 درهم • توصيل مراكش 10 دراهم</span>
+      <span class="sticky-sub">بدلاً من 18 درهماً • توصيل مراكش 10 دراهم</span>
     </div>
     <a href="#order-form" class="sticky-btn">اطلب الآن</a>
   </div>
@@ -925,20 +920,20 @@
 
       const images = [
         {
-          src: "1000254023.avif",
-          caption: "حبيبات معطرة للملابس تمنح رائحة زهرية منعشة دون فرك يدوي مزعج."
+          src: "pic1.jpeg",
+          caption: "حبيبات معطرة مركزة للملابس تمنح رائحة زهرية منعشة بسهولة وراحة أثناء الغسيل."
         },
         {
-          src: "1000254026.avif",
-          caption: "طريقة الاستعمال والتحكم في درجة العطر حسب كمية الملابس."
+          src: "pic2.jpeg",
+          caption: "إرشادات الاستخدام والتحكم في درجة العطر حسب كمية الملابس."
         },
         {
-          src: "1000254025.avif",
-          caption: "سهلة وعملية لإضافة الحبيبات والحفاظ على نظافة الملابس ورائحتها."
+          src: "pic3.jpeg",
+          caption: "استخدام عملي وسريع للحفاظ على نظافة الملابس وانتعاشها."
         },
         {
-          src: "1000254024.avif",
-          caption: "تساعد على تنعيم الأقمشة وتقليل الكهرباء الساكنة مع عطر يدوم طويلاً."
+          src: "pic4.jpeg",
+          caption: "تساعد على تنعيم الأقمشة وتقليل الكهرباء الساكنة مع ثبات عطري طويل."
         }
       ];
 
@@ -1002,6 +997,10 @@
       const itemsTotalText = document.getElementById("itemsTotalText");
       const grandTotalText = document.getElementById("grandTotalText");
 
+      function formatMad(amount) {
+        return amount === 1 ? "1 درهم" : amount === 2 ? "2 درهمان" : amount + " دراهم";
+      }
+
       function syncChips(qty) {
         qtyChips.forEach((chip) => {
           chip.classList.toggle("active", parseInt(chip.dataset.qty, 10) === qty);
@@ -1014,8 +1013,8 @@
         const grandTotal = itemsTotal + DELIVERY_FEE;
         const packLabel = qty === 1 ? "1 باكية" : qty + " باكيات";
         qtySummaryText.textContent = packLabel + " (" + (qty * 100) + " حبة)";
-        itemsTotalText.textContent = itemsTotal + " درهم";
-        grandTotalText.textContent = grandTotal + " درهم";
+        itemsTotalText.textContent = formatMad(itemsTotal);
+        grandTotalText.textContent = formatMad(grandTotal);
         syncChips(qty);
         return { qty, itemsTotal, grandTotal };
       }
@@ -1040,21 +1039,21 @@
         const { qty, itemsTotal, grandTotal } = updateSummary();
 
         if (!name || !phone || !neighborhood) {
-          alert("المرجو تعبئة الاسم الكامل، رقم الهاتف، والحي في مراكش.");
+          alert("يرجى تعبئة الاسم الكامل، رقم الهاتف، والحي في مراكش.");
           return;
         }
 
         const message =
           "طلب جديد - حبيبات معطرة للملابس (100 حبة)\n" +
           "------------------------\n" +
-          "الاسم: " + name + "\n" +
-          "الهاتف: " + phone + "\n" +
+          "الاسم الكامل: " + name + "\n" +
+          "رقم الهاتف: " + phone + "\n" +
           "المدينة / الحي: مراكش - " + neighborhood + "\n" +
           "الكمية: " + qty + " باكية (" + (qty * 100) + " حبة)\n" +
-          "ثمن الباكيات (9 د/باكية): " + itemsTotal + " درهم\n" +
-          "التوصيل داخل مراكش: " + DELIVERY_FEE + " درهم\n" +
-          "المجموع الكلي: " + grandTotal + " درهم\n" +
-          "الدفع: عند الاستلام";
+          "قيمة الباكيات (9 دراهم/باكية): " + itemsTotal + " دراهم\n" +
+          "رسوم التوصيل داخل مراكش: " + DELIVERY_FEE + " دراهم\n" +
+          "الإجمالي المستحق: " + grandTotal + " دراهم\n" +
+          "طريقة الدفع: عند الاستلام";
 
         const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
         window.open(url, "_blank", "noopener,noreferrer");
